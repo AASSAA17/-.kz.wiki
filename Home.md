@@ -16,3 +16,16 @@
 | Уточнить значение слота, удержания, WIP или WSJF | [Словарь](https://github.com/AASSAA17/-.kz/wiki/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C) |
 
 **Маршрут для защиты.** Начните с выбора площадки, покажите проверку контактов в заявке, затем календарь владельца. Откройте карточку той же функции на недельной доске и перейдите к её источнику. Для примера доступны [итоговая доска](https://github.com/users/AASSAA17/projects/19) и [сценарий показа календаря](https://github.com/AASSAA17/-.kz/blob/main/docs/owner-calendar.md).
+
+## Для индивидуальной защиты
+
+- [Сценарий индивидуальной защиты](https://github.com/AASSAA17/-.kz/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0)
+- [Как проект вырос с сентября](https://github.com/AASSAA17/-.kz/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B8-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5)
+- [23 функции с переходом к строке кода](https://github.com/AASSAA17/-.kz/wiki/%D0%A3%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B9)
+- [Экраны и запросы API](https://github.com/AASSAA17/-.kz/wiki/%D0%AD%D0%BA%D1%80%D0%B0%D0%BD%D1%8B-%D0%B8-API)
+- [Архитектура и хранение данных](https://github.com/AASSAA17/-.kz/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5)
+- [Заявка и её статусы](https://github.com/AASSAA17/-.kz/wiki/%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0-%D0%BF%D0%BE-%D1%88%D0%B0%D0%B3%D0%B0%D0%BC)
+- [Где поменять текст сайта](https://github.com/AASSAA17/-.kz/wiki/%D0%93%D0%B4%D0%B5-%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D1%8F%D1%82%D1%8C-%D1%82%D0%B5%D0%BA%D1%81%D1%82)
+- [Команды проверки и частые проблемы](https://github.com/AASSAA17/-.kz/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8-%D0%B8-%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80-%D1%81%D0%B1%D0%BE%D0%B5%D0%B2)
+
+В [указателе лабораторных](https://github.com/AASSAA17/-.kz/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B) у каждой ЛЗ есть собственная страница с вопросом работы, результатом, порядком показа и исходными материалами. Для первых восьми приложены прямые ссылки на Word, PDF, архив и приложения.
